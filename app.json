@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Farm Business School",
+    "slug": "farm-business-school",
+    "icon": "./assets/logo.png",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#FFFFFF"
+    },
+    "backgroundColor": "#FFFFFF",
+    "ios": {
+      "supportsTablet": true,
+      "backgroundColor": "#FFFFFF",
+      "bundleIdentifier": "com.aspirehr.farmwise"
+    },
+    "android": {
+      "package": "com.aspirehr.farmwise",
+      "adaptiveIcon": {
+        "backgroundColor": "#169DAB",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "dark": {
+            "backgroundColor": "#0F1A1B"
+          }
+        }
+      ]
+    ]
+  }
+}
