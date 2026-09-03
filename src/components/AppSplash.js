@@ -7,7 +7,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { PopInView, FadeInView, TypingDots } from './Motion';
 
 // Startup splash — a soft decorative backdrop behind the main FarmerSchool
-// mark, with the AspireHR credit kept small and out of the way at the
+// mark, with the SoftSphere Solution credit kept small and out of the way at the
 // bottom instead of competing with the brand for attention up top.
 export default function AppSplash() {
   const { colors } = useTheme();

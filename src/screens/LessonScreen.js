@@ -15,19 +15,24 @@ import SpeakerButton from '../components/SpeakerButton';
 import { stop } from '../utils/speech';
 import { FadeInView, PopInView, AnimatedPressable } from '../components/Motion';
 
-// Real orchard photos where we have them; falls back to the generated
-// placeholder for any lesson that isn't covered yet.
+// Keyed by `${courseId}/${lessonId}` rather than lessonId alone — several
+// courses each have their own "l1" lesson, so a plain lessonId key would
+// collide between e.g. the apricot intro and the apple scab lesson.
 const LESSON_IMAGES = {
-  'l1': require('../images/l1-introduction.jpeg'),
-  'l1b': require('../images/l1b-major-pests-overview.jpeg'),
-  'l2': require('../images/l2-flat-headed-borer.jpeg'),
-  'l3': require('../images/l3-shot-hole-borer.jpeg'),
-  'l4': require('../images/l4-round-headed-borer.jpeg'),
-  'l5': require('../images/l5-where-borers-attack.jpeg'),
-  'l6': require('../../assets/lesson-l6.png'), // no real photo supplied yet
-  'l7': require('../images/l7-shot-hole-disease.jpeg'),
-  'l8': require('../images/l8-limb-dieback.jpeg'),
-  'l9': require('../images/l9-key-takeaways.jpeg'),
+  'apricot-pests-diseases/l1': require('../images/l1-introduction.jpeg'),
+  'apricot-pests-diseases/l1b': require('../images/l1b-major-pests-overview.jpeg'),
+  'apricot-pests-diseases/l2': require('../images/l2-flat-headed-borer.jpeg'),
+  'apricot-pests-diseases/l3': require('../images/l3-shot-hole-borer.jpeg'),
+  'apricot-pests-diseases/l4': require('../images/l4-round-headed-borer.jpeg'),
+  'apricot-pests-diseases/l5': require('../images/l5-where-borers-attack.jpeg'),
+  'apricot-pests-diseases/l6': require('../../assets/lesson-l6.png'), // no real photo supplied yet
+  'apricot-pests-diseases/l7': require('../images/l7-shot-hole-disease.jpeg'),
+  'apricot-pests-diseases/l8': require('../images/l8-limb-dieback.jpeg'),
+  'apricot-pests-diseases/l9': require('../images/l9-key-takeaways.jpeg'),
+  'apple-scab/l1': require('../images/apple-crop.jpg'),
+  'onion-downy-mildew/l1': require('../images/onion-crop.jpg'),
+  'cattle-respiratory/l1': require('../images/cattle-crop.jpg'),
+  'goat-mange/l1': require('../images/goat-crop.jpg'),
 };
 
 function PointRow({ line, index, total, colors, styles, locale, isRTL }) {
@@ -59,7 +64,7 @@ export default function LessonScreen({ route, navigation }) {
   const lesson = course?.lessons[idx];
   const nextLesson = course?.lessons[idx + 1];
   const done = lesson ? isLessonComplete(lesson.id) : false;
-  const lessonImage = lesson ? (LESSON_IMAGES[lesson.id] || require('../../assets/course-apricot.png')) : require('../../assets/course-apricot.png');
+  const lessonImage = lesson ? (LESSON_IMAGES[`${courseId}/${lesson.id}`] || require('../../assets/course-apricot.png')) : require('../../assets/course-apricot.png');
 
   const title = lesson ? localize(lesson.title, language) : '';
   const body = lesson ? localize(lesson.body, language) : [];

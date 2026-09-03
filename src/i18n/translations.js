@@ -14,8 +14,8 @@ export const RTL_LANGUAGES = LANGUAGES.filter((l) => l.rtl).map((l) => l.code);
 export const TRANSLATIONS = {
   en: {
     'app.tagline': 'Learn Smart. Farm Better. Grow More.',
-    'app.footerBrand': 'Farm Business School by AspireHR — Learn Smart. Farm Better. Grow More.',
-    'app.madeBy': 'Made by AspireHR',
+    'app.footerBrand': 'Farm Business School by SoftSphere Solution — Learn Smart. Farm Better. Grow More.',
+    'app.madeBy': 'Made by SoftSphere Solution',
 
     'nav.home': 'Home',
     'nav.progress': 'Progress',
@@ -59,6 +59,9 @@ export const TRANSLATIONS = {
     'courseDetail.pctComplete': '{{pct}}% complete',
     'courseDetail.lessonOf': 'Lesson {{index}} of {{total}}',
     'courseDetail.done': 'Done',
+    'courseDetail.pestsDiseases': 'Pests & Diseases at a Glance',
+    'courseDetail.pestLabel': 'Pest',
+    'courseDetail.diseaseLabel': 'Disease',
 
     'lesson.notFound': 'Lesson not found.',
     'lesson.completed': 'Completed',
@@ -133,11 +136,11 @@ export const TRANSLATIONS = {
     'chat.topic.prevention':
       'The best prevention across all these problems is the same: keep trees healthy and well watered, inspect trunks and leaves regularly, and remove badly damaged material quickly. Early action makes treatment much easier.',
     'chat.title': 'Agri Expert',
-    'chat.subtitle': 'by AspireHR · Agri Expert',
+    'chat.subtitle': 'by SoftSphere Solution · Agri Expert',
     'chat.placeholder': 'Type your question...',
     'chat.send': 'Send',
     'chat.goHome': 'Go to Home',
-    'chat.brandBar': 'Farm Business School by AspireHR — Learn Smart. Farm Better.',
+    'chat.brandBar': 'Farm Business School by SoftSphere Solution — Learn Smart. Farm Better.',
 
     'profile.appearance': 'Appearance',
     'profile.language': 'Language',
@@ -153,7 +156,7 @@ export const TRANSLATIONS = {
     'profile.logoutMsg': 'You can log back in anytime with the same name and email.',
     'profile.cancel': 'Cancel',
     'profile.confirmReset': 'Reset',
-    'profile.footerNote': 'Farm Business School by AspireHR © 2025 — demo build',
+    'profile.footerNote': 'Farm Business School by SoftSphere Solution © 2025 — demo build',
 
     'theme.light': 'Light',
     'theme.dark': 'Dark',
@@ -162,8 +165,8 @@ export const TRANSLATIONS = {
 
   ur: {
     'app.tagline': 'سمجھداری سے سیکھیں۔ بہتر کاشتکاری کریں۔ زیادہ اگائیں۔',
-    'app.footerBrand': 'Farm Business School از AspireHR — سمجھداری سے سیکھیں۔ بہتر کاشتکاری کریں۔ زیادہ اگائیں۔',
-    'app.madeBy': 'AspireHR کی جانب سے تیار کردہ',
+    'app.footerBrand': 'Farm Business School از SoftSphere Solution — سمجھداری سے سیکھیں۔ بہتر کاشتکاری کریں۔ زیادہ اگائیں۔',
+    'app.madeBy': 'SoftSphere Solution کی جانب سے تیار کردہ',
 
     'nav.home': 'ہوم',
     'nav.progress': 'پیش رفت',
@@ -207,6 +210,9 @@ export const TRANSLATIONS = {
     'courseDetail.pctComplete': '{{pct}}% مکمل',
     'courseDetail.lessonOf': '{{total}} میں سے سبق {{index}}',
     'courseDetail.done': 'مکمل',
+    'courseDetail.pestsDiseases': 'ایک نظر میں کیڑے اور بیماریاں',
+    'courseDetail.pestLabel': 'کیڑا',
+    'courseDetail.diseaseLabel': 'بیماری',
 
     'lesson.notFound': 'سبق نہیں ملا۔',
     'lesson.completed': 'مکمل',
@@ -281,11 +287,11 @@ export const TRANSLATIONS = {
     'chat.topic.prevention':
       'ان تمام مسائل سے بچاؤ کا بہترین طریقہ ایک جیسا ہے: درختوں کو صحت مند اور اچھی طرح پانی دار رکھیں، تنوں اور پتوں کا باقاعدگی سے معائنہ کریں، اور شدید نقصان زدہ حصے فوری ہٹا دیں۔ جلد اقدام علاج کو کہیں آسان بنا دیتا ہے۔',
     'chat.title': 'زرعی ماہر',
-    'chat.subtitle': 'AspireHR کی جانب سے · زرعی ماہر',
+    'chat.subtitle': 'SoftSphere Solution کی جانب سے · زرعی ماہر',
     'chat.placeholder': 'اپنا سوال لکھیں...',
     'chat.send': 'بھیجیں',
     'chat.goHome': 'ہوم پر جائیں',
-    'chat.brandBar': 'Farm Business School از AspireHR — سمجھداری سے سیکھیں۔ بہتر کاشتکاری کریں۔',
+    'chat.brandBar': 'Farm Business School از SoftSphere Solution — سمجھداری سے سیکھیں۔ بہتر کاشتکاری کریں۔',
 
     'profile.appearance': 'ظاہری شکل',
     'profile.language': 'زبان',
@@ -301,7 +307,7 @@ export const TRANSLATIONS = {
     'profile.logoutMsg': 'آپ کسی بھی وقت اسی نام اور ای میل سے دوبارہ لاگ ان کر سکتے ہیں۔',
     'profile.cancel': 'منسوخ کریں',
     'profile.confirmReset': 'ری سیٹ',
-    'profile.footerNote': 'Farm Business School از AspireHR © 2025 — ڈیمو ورژن',
+    'profile.footerNote': 'Farm Business School از SoftSphere Solution © 2025 — ڈیمو ورژن',
 
     'theme.light': 'روشن',
     'theme.dark': 'تاریک',
@@ -310,8 +316,8 @@ export const TRANSLATIONS = {
 
   ar: {
     'app.tagline': 'تعلّم بذكاء. ازرع بشكل أفضل. أنتج أكثر.',
-    'app.footerBrand': 'Farm Business School من AspireHR — تعلّم بذكاء. ازرع بشكل أفضل. أنتج أكثر.',
-    'app.madeBy': 'من إعداد AspireHR',
+    'app.footerBrand': 'Farm Business School من SoftSphere Solution — تعلّم بذكاء. ازرع بشكل أفضل. أنتج أكثر.',
+    'app.madeBy': 'من إعداد SoftSphere Solution',
 
     'nav.home': 'الرئيسية',
     'nav.progress': 'التقدم',
@@ -355,6 +361,9 @@ export const TRANSLATIONS = {
     'courseDetail.pctComplete': '{{pct}}% مكتمل',
     'courseDetail.lessonOf': 'الدرس {{index}} من {{total}}',
     'courseDetail.done': 'منتهي',
+    'courseDetail.pestsDiseases': 'الآفات والأمراض في لمحة',
+    'courseDetail.pestLabel': 'آفة',
+    'courseDetail.diseaseLabel': 'مرض',
 
     'lesson.notFound': 'الدرس غير موجود.',
     'lesson.completed': 'مكتمل',
@@ -429,11 +438,11 @@ export const TRANSLATIONS = {
     'chat.topic.prevention':
       'أفضل وقاية من كل هذه المشكلات واحدة: حافظ على صحة الأشجار وريّها جيدًا، افحص الجذوع والأوراق بانتظام، وأزل المواد المتضررة بشدة بسرعة. التصرف المبكر يجعل العلاج أسهل بكثير.',
     'chat.title': 'خبير زراعي',
-    'chat.subtitle': 'من AspireHR · خبير زراعي',
+    'chat.subtitle': 'من SoftSphere Solution · خبير زراعي',
     'chat.placeholder': 'اكتب سؤالك...',
     'chat.send': 'إرسال',
     'chat.goHome': 'الذهاب إلى الرئيسية',
-    'chat.brandBar': 'Farm Business School من AspireHR — تعلّم بذكاء. ازرع بشكل أفضل.',
+    'chat.brandBar': 'Farm Business School من SoftSphere Solution — تعلّم بذكاء. ازرع بشكل أفضل.',
 
     'profile.appearance': 'المظهر',
     'profile.language': 'اللغة',
@@ -449,7 +458,7 @@ export const TRANSLATIONS = {
     'profile.logoutMsg': 'يمكنك تسجيل الدخول مرة أخرى في أي وقت بنفس الاسم والبريد الإلكتروني.',
     'profile.cancel': 'إلغاء',
     'profile.confirmReset': 'إعادة تعيين',
-    'profile.footerNote': 'Farm Business School من AspireHR © 2025 — نسخة تجريبية',
+    'profile.footerNote': 'Farm Business School من SoftSphere Solution © 2025 — نسخة تجريبية',
 
     'theme.light': 'فاتح',
     'theme.dark': 'داكن',
@@ -458,8 +467,8 @@ export const TRANSLATIONS = {
 
   ps: {
     'app.tagline': 'په هوښیارۍ زده کړه. غوره کرنه وکړه. ډېر وده وکړه.',
-    'app.footerBrand': 'Farm Business School د AspireHR لخوا — په هوښیارۍ زده کړه. غوره کرنه وکړه. ډېر وده وکړه.',
-    'app.madeBy': 'د AspireHR لخوا جوړ شوی',
+    'app.footerBrand': 'Farm Business School د SoftSphere Solution لخوا — په هوښیارۍ زده کړه. غوره کرنه وکړه. ډېر وده وکړه.',
+    'app.madeBy': 'د SoftSphere Solution لخوا جوړ شوی',
 
     'nav.home': 'کور',
     'nav.progress': 'پرمختګ',
@@ -503,6 +512,9 @@ export const TRANSLATIONS = {
     'courseDetail.pctComplete': '{{pct}}% بشپړ',
     'courseDetail.lessonOf': 'درس {{index}} د {{total}} څخه',
     'courseDetail.done': 'بشپړ',
+    'courseDetail.pestsDiseases': 'په یوه کتنه کې کيټان او ناروغۍ',
+    'courseDetail.pestLabel': 'کيټ',
+    'courseDetail.diseaseLabel': 'ناروغي',
 
     'lesson.notFound': 'درس ونه موندل شو.',
     'lesson.completed': 'بشپړ شوی',
@@ -577,11 +589,11 @@ export const TRANSLATIONS = {
     'chat.topic.prevention':
       'د دې ټولو ستونزو مخنیوی ورته دی: ونې روغې او ښه اوبه لرونکې وساتئ، تنې او پاڼې منظم وګورئ، او په جدي توګه زیانمن شوی مواد ژر لرې کړئ. وختي عمل درملنه ډېره اسانه کوي.',
     'chat.title': 'کرنیز کارپوه',
-    'chat.subtitle': 'د AspireHR لخوا · کرنیز کارپوه',
+    'chat.subtitle': 'د SoftSphere Solution لخوا · کرنیز کارپوه',
     'chat.placeholder': 'خپله پوښتنه ولیکئ...',
     'chat.send': 'لېږل',
     'chat.goHome': 'کور ته لاړ شئ',
-    'chat.brandBar': 'Farm Business School د AspireHR لخوا — په هوښیارۍ زده کړه. غوره کرنه وکړه.',
+    'chat.brandBar': 'Farm Business School د SoftSphere Solution لخوا — په هوښیارۍ زده کړه. غوره کرنه وکړه.',
 
     'profile.appearance': 'بڼه',
     'profile.language': 'ژبه',
@@ -597,7 +609,7 @@ export const TRANSLATIONS = {
     'profile.logoutMsg': 'تاسو کولی شئ هر وخت د ورته نوم او بریښنالیک سره بیا ننوځئ.',
     'profile.cancel': 'لغوه کول',
     'profile.confirmReset': 'بیا تنظیم',
-    'profile.footerNote': 'Farm Business School د AspireHR لخوا © 2025 — ډیمو نسخه',
+    'profile.footerNote': 'Farm Business School د SoftSphere Solution لخوا © 2025 — ډیمو نسخه',
 
     'theme.light': 'رڼا',
     'theme.dark': 'تیاره',

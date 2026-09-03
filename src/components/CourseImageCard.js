@@ -13,6 +13,10 @@ import { AnimatedPressable } from './Motion';
 // (mango/wheat/cotton aren't available yet anyway).
 const CROP_IMAGE = {
   apricot: require('../images/l1-introduction.jpeg'),
+  apple: require('../images/apple-crop.jpg'),
+  onion: require('../images/onion-crop.jpg'),
+  cattle: require('../images/cattle-crop.jpg'),
+  goat: require('../images/goat-crop.jpg'),
   mango: require('../../assets/course-mango.png'),
   wheat: require('../../assets/course-wheat.png'),
   cotton: require('../../assets/course-cotton.png'),

@@ -31,6 +31,10 @@ const EMOJI_TO_ICON = {
   '🍂': 'leaf',
   '⭐': 'star',
   '✔': 'checkmark-done',
+  '🍎': 'nutrition',
+  '🧅': 'leaf',
+  '🐄': 'paw',
+  '🐐': 'paw',
 };
 
 // Maps the friendly keys used across screens to Ionicons names.

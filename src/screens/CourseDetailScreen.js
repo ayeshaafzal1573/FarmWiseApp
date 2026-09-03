@@ -14,6 +14,54 @@ import AppIcon from '../components/AppIcon';
 import SpeakerButton from '../components/SpeakerButton';
 import { FadeInView, AnimatedPressable } from '../components/Motion';
 
+// cropId -> course hero photo. Falls back to the apricot orchard shot for
+// crops without a real photo yet.
+const HERO_IMAGE = {
+  apricot: require('../images/l1-introduction.jpeg'),
+  apple: require('../images/apple-crop.jpg'),
+  onion: require('../images/onion-crop.jpg'),
+  cattle: require('../images/cattle-crop.jpg'),
+  goat: require('../images/goat-crop.jpg'),
+};
+
+// One row in the "Pests & Diseases at a Glance" reference card — pulls the
+// lesson's own icon/title (so names never drift out of sync with the
+// lesson itself) and adds the short summary + pest/disease tag.
+function PestDiseaseRow({ entry, lesson, onPress, colors, styles, t, language, locale, isRTL }) {
+  const title = localize(lesson.title, language);
+  const summary = localize(entry.summary, language);
+  const isPest = entry.type === 'pest';
+  return (
+    <AnimatedPressable onPress={onPress}>
+      <View style={[styles.lessonCard, isRTL && { flexDirection: 'row-reverse' }]}>
+        <View
+          style={[
+            styles.lessonIconBox,
+            { backgroundColor: isPest ? colors.dangerBg : colors.badgeBg },
+            isRTL && { marginRight: 0, marginLeft: SPACING.sm },
+          ]}
+        >
+          <AppIcon name={lesson.icon} size={24} color={isPest ? colors.danger : colors.primary} />
+        </View>
+        <View style={{ flex: 1 }}>
+          <View style={[{ flexDirection: 'row', alignItems: 'center', gap: 6 }, isRTL && { flexDirection: 'row-reverse' }]}>
+            <Text style={[styles.lessonTitle, { color: colors.text, textAlign: isRTL ? 'right' : 'left' }]}>{title}</Text>
+            <Badge
+              text={isPest ? t('courseDetail.pestLabel') : t('courseDetail.diseaseLabel')}
+              tone={isPest ? 'danger' : 'badge'}
+              animated={false}
+            />
+          </View>
+          <Text style={[styles.lessonMeta, { color: colors.textSecondary, textAlign: isRTL ? 'right' : 'left' }]} numberOfLines={2}>
+            {summary}
+          </Text>
+        </View>
+        <SpeakerButton text={`${title}. ${summary}`} size="sm" language={locale} />
+      </View>
+    </AnimatedPressable>
+  );
+}
+
 function LessonRow({ lesson, index, total, done, onPress, colors, styles, t, language, locale, isRTL }) {
   const title = localize(lesson.title, language);
   return (
@@ -50,7 +98,7 @@ export default function CourseDetailScreen({ route, navigation }) {
     );
   }
 
-  const { course } = result;
+  const { course, cropId } = result;
   const title = localize(course.title, language);
   const description = localize(course.description, language);
   const quizTitle = localize(course.quiz.title, language);
@@ -60,7 +108,7 @@ export default function CourseDetailScreen({ route, navigation }) {
   const passed = quizResult && quizResult.pct >= course.quiz.passScore;
   const total = course.lessons.length;
 
-  const heroImage = require('../images/l1-introduction.jpeg');
+  const heroImage = HERO_IMAGE[cropId] || require('../images/l1-introduction.jpeg');
 
   return (
     <SafeAreaView style={styles.safe} edges={['left', 'right', 'bottom']}>
@@ -154,6 +202,31 @@ export default function CourseDetailScreen({ route, navigation }) {
             )}
           </Card>
         </FadeInView>
+
+        {!!course.pestsDiseases?.length && (
+          <>
+            <SectionHeading label={t('courseDetail.pestsDiseases')} isRTL={isRTL} style={styles.sectionHeading} />
+            {course.pestsDiseases.map((entry, idx) => {
+              const lesson = course.lessons.find((l) => l.id === entry.lessonId);
+              if (!lesson) return null;
+              return (
+                <FadeInView key={entry.lessonId} delay={course.lessons.length * 50 + 200 + idx * 50}>
+                  <PestDiseaseRow
+                    entry={entry}
+                    lesson={lesson}
+                    colors={colors}
+                    styles={styles}
+                    t={t}
+                    language={language}
+                    locale={locale}
+                    isRTL={isRTL}
+                    onPress={() => navigation.navigate('Lesson', { courseId: course.id, lessonId: lesson.id })}
+                  />
+                </FadeInView>
+              );
+            })}
+          </>
+        )}
 
         <FadeInView delay={course.lessons.length * 50 + 160} style={styles.footer}>
           <Text style={[typography.caption, { color: colors.primary, fontWeight: FONTS.bold, textAlign: 'center' }]}>
