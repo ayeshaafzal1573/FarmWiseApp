@@ -2,7 +2,7 @@
   "expo": {
     "name": "Farm Business School",
     "slug": "farm-business-school",
-    "icon": "./assets/logo.png",
+    "icon": "./assets/app-icon.png",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
@@ -32,12 +32,15 @@
       [
         "expo-splash-screen",
         {
+          "image": "./assets/logo.png",
+          "imageWidth": 200,
           "backgroundColor": "#FFFFFF",
           "dark": {
             "backgroundColor": "#0F1A1B"
           }
         }
-      ]
+      ],
+      "expo-font"
     ],
     "extra": {
       "eas": {
