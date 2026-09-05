@@ -16,7 +16,6 @@ import { TypingDots, AnimatedPressable } from '../components/Motion';
 // relevant lesson pointer. Falls back to a generic reply only when
 // nothing matches.
 const TOPIC_KEYWORDS = {
-  greeting: ['hello', 'hi ', 'hey', 'salam', 'assalam', 'السلام', 'سلام'],
   thanks: ['thank', 'thanks', 'shukriya', 'شکریہ', 'شكرا', 'مننه', 'ممنون'],
   borer: [
     'borer', 'hole in', 'holes in the trunk', 'frass', 'sawdust', 'tunnel',
