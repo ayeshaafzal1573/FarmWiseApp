@@ -37,7 +37,7 @@ export const TRANSLATIONS = {
     'login.button': 'Log in',
     'login.demoNote': 'Demo build — any name, CNIC, and password will log you in',
 
-    'home.greeting': 'Assalam-o-Alaikum,',
+    'home.greeting': 'Hy,',
     'home.subtitle': 'What would you like to learn today?',
     'home.yourCourses': 'Your Courses',
 
@@ -117,7 +117,7 @@ export const TRANSLATIONS = {
     'achv.dedicated.title': 'Dedicated Learner',
     'achv.dedicated.description': 'Master a course — lessons + quiz',
 
-    'chat.greeting': "Assalam-o-Alaikum! I'm your Farm Business School agricultural expert. Ask me anything about your crops.",
+    'chat.greeting': "Hy! I'm your Farm Business School agricultural expert. Ask me anything about your crops.",
     'chat.reply1': "Thanks for sharing that. Can you tell me which crop and roughly how many trees/plants are affected?",
     'chat.reply2':
       "Got it — based on what you've described, please check the relevant lesson in your course for identification signs, and keep an eye on it over the next few days.",
@@ -125,7 +125,7 @@ export const TRANSLATIONS = {
       "That's a good question. In the demo version I can only give general guidance — in the full app, an expert will reply here directly.",
     'chat.reply4':
       'Noted. If the symptoms match what you saw in the course lessons, follow the prevention steps listed there and monitor the tree weekly.',
-    'chat.topic.greeting': "Wa alaikum assalam! Tell me what's happening with your apricot trees and I'll help you work out what it might be.",
+    'chat.topic.greeting': "Hy! Tell me what's happening with your apricot trees and I'll help you work out what it might be.",
     'chat.topic.thanks': "You're welcome! Feel free to ask if anything else comes up with your trees.",
     'chat.topic.borer':
       "That sounds like a borer problem — look for oval or small round holes in the trunk, sawdust-like frass, or loose bark. Borers mainly attack trees that are weak or stressed, so keep the tree healthy and inspect it regularly. See the \"Managing Borer Problems\" lesson in your course for the full steps.",
